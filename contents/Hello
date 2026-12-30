@@ -34,7 +34,12 @@ fi)
 <h2>Hello!</h2>
 <p>This is my personal website where I publish some software I've written for
 fun, or simply because I needed it.</p>
-<p>Here you can find a few apps for Android smartphones, such as yet another
+<p><strong>
+Almost all of this predates AI-assisted coding at human parity, so much of it
+is obsolete and looks primitive next to what's possible today. Treat it mainly
+as an artifact of its time.</strong></p>
+<p>Anyway, here you can find a few apps for Android smartphones, such as
+yet another
 <a href="apps-android.html#binary-eye">barcode scanner app</a>,
 or a minimalist
 <a href="apps-android.html#pie-launcher">home screen launcher</a>
