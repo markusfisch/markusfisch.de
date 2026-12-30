@@ -70,6 +70,22 @@
 	{
 		"cat": "Apps",
 		"subcat": "Android",
+		"name": "ShadeTasks",
+		"icon": "screenshots/shade_tasks_icon.svg",
+		"description": "<p>Shows your open tasks in a permanent notification.</p>\n<p>Check off a task right in the notification and it disappears. Add new tasks with the inline reply of the notification. Tasks can repeat daily, weekly or every 30 days, and can be planned ahead in the calendar, which also shows what you got done.</p>\n<p>No account, no cloud, no internet permission.</p>",
+		"dob": "2026-11",
+		"loc": "../ShadeTasks app/src/main",
+		"lang": "Kotlin",
+		"license": "Unlicense",
+		"links": {
+			"Google Play": "https://play.google.com/store/apps/details?id=de.markusfisch.android.shadetasks",
+			"Source": "https://github.com/markusfisch/ShadeTasks",
+			"Releases": "https://github.com/markusfisch/ShadeTasks/releases"
+		}
+	},
+	{
+		"cat": "Apps",
+		"subcat": "Android",
 		"name": "Decisions",
 		"icon": "screenshots/decisions_icon.svg",
 		"description": "<p>Helps making decisions. Works like this:</p>\n<ol>\n<li>Write down pros and cons</li>\n<li>Weigh arguments from 1 to 10</li>\n<li>Get a recommendation</li>\n</ol>\n<p>Inspired by this <a href=\"http://time.com/3772262/billionaire-trick-for-decisions/\">Time article</a>.</p>",
