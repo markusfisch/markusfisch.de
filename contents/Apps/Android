@@ -54,9 +54,9 @@
 <li><a href="https://github.com/markusfisch/ScreenTime/releases">Releases</a></li>
 </ul></article>
 
-<article><a href="https://play.google.com/store/apps/details?id=de.markusfisch.android.shadetasks" class="IconLink"><img src="screenshots/shade_tasks_icon.svg" alt="ShadeTasks Icon"/></a>
+<article><a href="https://play.google.com/store/apps/details?id=de.markusfisch.android.shadetasks" class="IconLink"><img src="screenshots/shade_tasks_icon.svg" alt="Shade Tasks Icon"/></a>
 
-<a name="shadetasks"><h2>ShadeTasks</h2></a>
+<a name="shade-tasks"><h2>Shade Tasks</h2></a>
 <p class="Stats"><time datetime="2026-11">November 2026</time> • $(loc ../ShadeTasks app/src/main) • Kotlin • Unlicense</p>
 <p>Shows your open tasks in a permanent notification.</p>
 <p>Check off a task right in the notification and it disappears. Add new tasks with the inline reply of the notification. Tasks can repeat daily, weekly or every 30 days, and can be planned ahead in the calendar, which also shows what you got done.</p>

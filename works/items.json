@@ -70,7 +70,7 @@
 	{
 		"cat": "Apps",
 		"subcat": "Android",
-		"name": "ShadeTasks",
+		"name": "Shade Tasks",
 		"icon": "screenshots/shade_tasks_icon.svg",
 		"description": "<p>Shows your open tasks in a permanent notification.</p>\n<p>Check off a task right in the notification and it disappears. Add new tasks with the inline reply of the notification. Tasks can repeat daily, weekly or every 30 days, and can be planned ahead in the calendar, which also shows what you got done.</p>\n<p>No account, no cloud, no internet permission.</p>",
 		"dob": "2026-11",
