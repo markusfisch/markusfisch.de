@@ -980,7 +980,7 @@
 		"cat": "Tools",
 		"subcat": "Shell",
 		"name": "annual",
-		"description": "<p>Generate an annual report from your local git repositories.</p>\n<p>Here are my reports since I started using git, professional and personal repositories combined.</p>",
+		"description": "<p>Generate an annual report from your local git repositories.</p>\n<p>Here are my reports since I started using git, professional and personal repositories combined, until 2026, when AI made this meaningless.</p>",
 		"dob": "2016-10",
 		"loc": "../gists/annual annual",
 		"lang": "bash",
